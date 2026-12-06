@@ -1,0 +1,15 @@
+{
+  "jobs": [
+    {
+      "job_id": "EXAMPLE-001",
+      "company": "Example Cooperative",
+      "job_title": "Operations Coordinator",
+      "job_url": "https://example.invalid/jobs/operations-coordinator",
+      "country": "US",
+      "location": "Remote (fictional)",
+      "status": "Pending",
+      "source": "Fictional demo data",
+      "required_qualifications": "Coordinate intake, maintain documentation, and prepare reports."
+    }
+  ]
+}
